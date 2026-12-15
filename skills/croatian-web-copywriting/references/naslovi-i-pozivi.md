@@ -36,7 +36,7 @@ The mistake to avoid: eyebrow and headline saying the same thing
 
 ## 2. Naslovi
 
-A headline earns the next five seconds of attention. In Croatian, four things make it
+A headline earns the next five seconds of attention. In Croatian, five things make it
 work:
 
 **1. Lead with the reader's benefit, not the company's identity.**
@@ -53,6 +53,19 @@ Wordplay is a bonus *after* the meaning lands, never instead of it.
 
 **4. Sentence case, one idea, no Title Case, no hype stack.** If you've used two
 adjectives, cut one. (`vrhunska, inovativna i pouzdana rješenja` → name the thing.)
+
+**5. Make the headline stand on its own, never a continuation of the eyebrow or tag.**
+A headline that opens with a preposition or conjunction (`S`, `Za`, `Bez`, `Uz`, `I`) only
+makes sense when read together with the label above it (`INTEGRACIJA` + `S postojećim
+programom`). On a card, in a slide or a link preview the reader sees the headline alone, and
+there it reads as a fragment. Name the thing as a noun phrase or a full claim.
+- ❌ `(A) · INTEGRACIJA` / `S postojećim programom` ✅ `(A) · INTEGRACIJA` / `Postojeći računovodstveni program`
+- ❌ `PAKET USLUGA` / `Za obitelji s djecom` ✅ `PAKET USLUGA` / `Obiteljski paket za dvoje odraslih i djecu`
+- ❌ `DOSTAVA` / `Bez troškova iznad 50 €` ✅ `DOSTAVA` / `Besplatna dostava za narudžbe iznad 50 €`
+
+Exception: a lead or body line may continue the headline (`Za obitelji koje putuju s djecom
+složili smo…`), and a fixed phrase that is itself the name (`Bez glutena` as a product label)
+is fine.
 
 A claim followed by its proof or texture works well, but join them with a comma or a
 colon, never an em dash (the loudest AI tell in Croatian, see `no-ai-slop.md`).
